@@ -1,0 +1,5 @@
+{
+  "name": "Shafi'i Fatwa Search",
+  "description": "Search for Islamic rulings (Fatwas) according to the Shafi'i school of jurisprudence.",
+  "requestFramePermissions": []
+}
